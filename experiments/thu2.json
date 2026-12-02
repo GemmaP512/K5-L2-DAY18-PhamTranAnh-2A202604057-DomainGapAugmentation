@@ -1,0 +1,12 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 có thể hạn chế giảm AP50 person trên ảnh thật.",
+  "synth": {
+    "count": 100
+  },
+  "real": 1,
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
